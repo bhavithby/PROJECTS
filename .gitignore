@@ -1,0 +1,10 @@
+﻿**/blip_cache/
+**/__pycache__/
+**/venv/
+**/.venv/
+**/node_modules/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
