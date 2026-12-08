@@ -1,0 +1,199 @@
+body {
+        margin-top: 50px;
+        margin-left: 5%;
+        margin-right: 5%;
+        font-family: "Play", sans-serif;
+        background: #DEEAEEs;
+        overflow-x: hidden;
+}
+
+
+.navbar {
+        background: #000000 !important;
+        border: none !important;
+        display: inline-block;
+        z-index: 1000;
+        color: #000000;
+}
+
+.navbar-inverse {
+    background: #000000 !important;
+    background-image: none !important;
+    border-color: #000000 !important;
+}
+
+
+.navbar li a {
+        color: #000000 !important;      
+}
+
+/**
+ * Hero & Search Sections
+ * Centralized components for artifact discovery.
+ */
+#top {
+        border: 1px solid #DEEAEE;
+        background: #fff;
+        border-radius: 10px;
+}
+
+#searchbox {
+        background: linear-gradient(to bottom, #f0a04b, #d8831c);
+        overflow: hidden;
+}
+
+#header {
+        margin-top: 20px;
+}
+
+/**
+ * Visual Assets
+ * Image wrappers and carousel orchestration.
+ */
+#myCarousel {
+        border: 1px solid #ccc;
+        margin-top: 10px;
+}
+
+#myCarousel img {
+        width: 100%;
+}
+
+/**
+ * Taxonomy Navigation
+ * Vertical category listing with structured borders.
+ */
+#category ul {
+        list-style-type: none;
+        overflow: hidden;
+        width: 100%;
+        border: 1px solid #ccc;
+        background: #fff;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+}
+
+#category li {
+        display: block;
+        font-weight: 400;
+        padding: 10px;
+        border-top: 1px solid #ccc;
+        margin-left: -40px;
+}
+
+/**
+ * Promotionals & Artifact Blocks
+ * Specialized cards for book presentation.
+ */
+#offer img {
+        margin-top: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #DEEAEE;
+}
+
+#new {
+        font-weight: 800;
+}
+
+.tag {
+        display: inline;
+        float: left;
+        padding: 2px 5px;
+        width: auto;
+        background: #90e137;
+        color: #fff;
+        height: 23px;
+}
+
+.tag-side {
+        display: inline;
+        float: left;
+}
+
+.book-block {
+        margin-top: 20px;
+        padding: 5px;
+        background: #fff;
+        border: 1px solid #DEEAEE;
+        border-radius: 10px;
+}
+
+/**
+ * Contributor Showcase
+ * Author profile grid styling.
+ */
+#author {
+        margin-top: 20px;
+        background: #fff;
+        border: 1px solid #DEEAEE;
+        border-radius: 10px;
+}
+
+#author .row {
+        margin-top: 20px;
+        margin-bottom: 20px;
+}
+
+#author h3 {
+        color: rgb(228, 55, 25);
+}
+
+/**
+ * Semantic Footer
+ * Dark-themed informational layer.
+ */
+/* footer {
+        background: #000000 !important;
+        margin-top: 20px;
+        border: 1px solid #DEEAEE;
+        border-radius: 5px;
+        color: #D67B22 !important;
+}
+
+footer .row {
+        padding: 10px;
+} */
+
+footer {
+    background: #000000 !important;
+    color: #D67B22 !important;
+    margin-top: 20px;
+    border: none;
+    border-radius: 0;
+    padding: 20px 0;
+}
+
+footer .container-fluid,
+footer .row,
+footer .col-md-8 {
+    background: #000000 !important;
+}
+
+footer h2,
+footer p,
+footer span {
+    color: #D67B22 !important;
+}
+
+footer hr {
+    border-color: #D67B22;
+}
+
+.form-control{
+    border-radius:50px !important;
+    height:50px;
+    padding-left:20px;
+    font-size:18px;
+    border:2px solid #D67B22;
+}
+
+.form-control:focus{
+    border-color:#D67B22;
+    box-shadow:0 0 10px rgba(214,123,34,0.5);
+}
+.book{
+    width:180px;
+    height:250px;
+    object-fit:cover;
+    margin:auto;
+}
